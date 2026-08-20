@@ -16,7 +16,6 @@ Flight prices fluctuate significantly due to multiple underlying factors. This t
 4. **Web Interface:** Built an interactive dashboard using Streamlit.
 
 ## Technologies Used
-- Python
 - Pandas & NumPy
 - Matplotlib & Seaborn
 - Scikit-Learn
@@ -31,3 +30,15 @@ Flight prices fluctuate significantly due to multiple underlying factors. This t
 2. Run EDA script: `python 01_eda.py`
 3. Run ML model: `python 02_model.py`
 4. Launch dashboard: `streamlit run app.py`
+
+---
+
+## License
+This project is open-source and available under the [MIT License](LICENSE). Feel free to fork, modify, and use it for your own directory cleanup needs
+
+---
+
+<p align="center">
+   <b>Built by a curious mess</b><br>
+  <sub>Laziness is the mother of automation.</sub>
+</p>
